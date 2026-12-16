@@ -15,7 +15,7 @@ jobs:
       DB_HOST: 127.0.0.1
     services:
       postgres:
-        image: postgres:13
+        image: public.ecr.aws/docker/library/postgres:13
         env:
           POSTGRES_DB: kittygram
           POSTGRES_USER: kittygram
